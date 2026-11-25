@@ -1,0 +1,37 @@
+                  FOOD BITES
+                   Jollibee
+                  E-RECEIPT
+
+Order Number                              1008
+Date                         November 24, 2026
+Time Ordered                          10:33 pm
+Order Type                            Delivery
+
+Item                          Qty       Amount
+----------------------------------------------
+Tuna Pie Trio                  10 PHP 2,940.00
+----------------------------------------------
+Subtotal                          PHP 2,940.00
+Tax (12%)                           PHP 352.80
+Delivery fee                         PHP 49.00
+TOTAL                             PHP 3,341.80
+
+                   Payment
+
+Method                        Cash on delivery
+Reference                         FB-PAY-00007
+Status                                    Paid
+
+               Customer Details
+
+Hannah Gutierrez
+09176659863
+hannahgutierrez@dlsu.edu.ph
+
+               Delivery Address
+DLSU
+                 Order Notes
+Preferred time: 10:00
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System

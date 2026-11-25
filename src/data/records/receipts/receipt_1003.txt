@@ -1,0 +1,37 @@
+                  FOOD BITES
+                     McDo
+                  E-RECEIPT
+
+Order Number                              1003
+Date                         November 24, 2026
+Time Ordered                           8:28 pm
+Order Type                             Takeout
+
+Item                          Qty       Amount
+----------------------------------------------
+1 pc. Mushroom Pepper Steak     1   PHP 143.00
+& Fries Meal
+----------------------------------------------
+Subtotal                            PHP 143.00
+Tax (12%)                            PHP 17.16
+TOTAL                               PHP 160.16
+
+                   Payment
+
+Method                        Cash on delivery
+Reference                         FB-PAY-00002
+Status                                    Paid
+
+               Customer Details
+
+Hannah
+09959287228
+hannah@gmail.com
+
+                  Pickup At
+McDo
+                 Order Notes
+Preferred time: 10
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System

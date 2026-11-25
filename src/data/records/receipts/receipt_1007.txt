@@ -1,0 +1,37 @@
+                  FOOD BITES
+                   Jollibee
+                  E-RECEIPT
+
+Order Number                              1007
+Date                         November 24, 2026
+Time Ordered                          10:09 pm
+Order Type                             Takeout
+
+Item                          Qty       Amount
+----------------------------------------------
+Sprite                          8   PHP 400.00
+----------------------------------------------
+Subtotal                            PHP 400.00
+Tax (12%)                            PHP 48.00
+TOTAL                               PHP 448.00
+
+                   Payment
+
+Method                         Cash at counter
+Reference                         FB-PAY-00006
+Status                                    Paid
+
+               Customer Details
+
+Hannah Gutierrez
+09176659863
+hannahgutierrez@dlsu.edu.ph
+
+                  Pickup At
+Jollibee
+                 Order Notes
+Preferred time: 1
+noone
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System

@@ -1,0 +1,39 @@
+                  FOOD BITES
+                   Jollibee
+                  E-RECEIPT
+
+Order Number                              1006
+Date                         November 24, 2026
+Time Ordered                          10:09 pm
+Order Type                            Delivery
+
+Item                          Qty       Amount
+----------------------------------------------
+Yumburger w/ Drink              5   PHP 535.00
+----------------------------------------------
+Subtotal                            PHP 535.00
+Senior Citizen discount (20%)      -PHP 107.00
+Tax (VAT-exempt)                      PHP 0.00
+Delivery fee                         PHP 49.00
+TOTAL                               PHP 477.00
+Senior Citizen ID                   ******3149
+
+                   Payment
+
+Method                        Cash on delivery
+Reference                         FB-PAY-00005
+Status                                    Paid
+
+               Customer Details
+
+Hannah Gutierrez
+09176659863
+hannahgutierrez@dlsu.edu.ph
+
+               Delivery Address
+Dlsu University Gate 3
+                 Order Notes
+Preferred time: 10:00 PM
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System

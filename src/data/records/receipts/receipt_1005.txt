@@ -1,0 +1,38 @@
+                  FOOD BITES
+                   Jollibee
+                  E-RECEIPT
+
+Order Number                              1005
+Date                         November 24, 2026
+Time Ordered                           9:24 pm
+Order Type                            Delivery
+
+Item                          Qty       Amount
+----------------------------------------------
+Yumburger w/ Drink              5   PHP 535.00
+Royal                           3   PHP 150.00
+----------------------------------------------
+Subtotal                            PHP 685.00
+Tax (12%)                            PHP 82.20
+Delivery fee                         PHP 49.00
+TOTAL                               PHP 816.20
+
+                   Payment
+
+Method                        Cash on delivery
+Reference                         FB-PAY-00004
+Status                                    Paid
+
+               Customer Details
+
+Hannah Grace Gutierrez
+09158508766
+hannahgutierrez11@gmail.com
+
+               Delivery Address
+Dlsu University Gate 2
+                 Order Notes
+Preferred time: 10:00 PM
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System

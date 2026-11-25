@@ -1,0 +1,39 @@
+                  FOOD BITES
+                     McDo
+                  E-RECEIPT
+
+Order Number                              1004
+Date                         November 24, 2026
+Time Ordered                           9:14 pm
+Order Type                            Delivery
+
+Item                          Qty       Amount
+----------------------------------------------
+Apple Pie                       4   PHP 180.00
+----------------------------------------------
+Subtotal                            PHP 180.00
+Senior Citizen discount (20%)       -PHP 36.00
+Tax (VAT-exempt)                      PHP 0.00
+Delivery fee                         PHP 49.00
+TOTAL                               PHP 193.00
+Senior Citizen ID                   ******7431
+
+                   Payment
+
+Method                        Cash on delivery
+Reference                         FB-PAY-00003
+Status                                    Paid
+
+               Customer Details
+
+Hannah Grace Gutierrez
+09158508766
+hannahgutierrez11@gmail.com
+
+               Delivery Address
+405 Maria Clara St Caloocan City
+                 Order Notes
+Preferred time: 10:00PM
+
+           Thank you for ordering!
+    Powered by Food Bites Ordering System
