@@ -255,6 +255,7 @@ public class Menu {
         if (owner instanceof BusinessOwner) {
             ((BusinessOwner) owner).getRestaurantIds().remove((Integer) restaurantId);
         }
+        System.out.println("Successfully removed " + restaurant.getName() + "!");
     }
 
     public List<BusinessOwner> browseBusinessOwners() {
