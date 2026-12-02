@@ -1130,6 +1130,7 @@ public class FoodBitesApp {
                     System.out.println("Created: " + createdRestaurant);
                     break;
                 case 3:
+                    printRestaurantList(menu.browseRestaurants());
                     restaurantId = readInt("Restaurant ID: ");
                     String updatedName = readLine("Name: ");
                     String updatedDescription = readLine("Description: ");
@@ -1139,6 +1140,7 @@ public class FoodBitesApp {
                     menu.updateRestaurant(user, restaurantId, updatedName, updatedDescription, updatedAddress, updatedOwnerEmail);
                     break;
                 case 4:
+                    printRestaurantList(menu.browseRestaurants());
                     restaurantId = readInt("Restaurant ID: ");
                     menu.removeRestaurant(user, restaurantId);
                     break;
