@@ -9,6 +9,5 @@ user_id,role,name,email,phone,password_hash,restaurant_id,registered_at
 8,DELIVERY_RIDER,Reiner,reiner@gmail.com,09158508766,bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f,-1,2026-11-23 20:52:59
 9,CUSTOMER,Hannah Grace Gutierrez,hannah_gutierrez@dlsu.edu.ph,09959287228,bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f,-1,2026-11-24 20:58:54
 10,CUSTOMER,Hannah Grace Gutierrez,hannahgutierrez11@gmail.com,09158508766,bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f,-1,2026-11-24 21:09:18
-11,CUSTOMER,Hannah Gutierrez,hannahgutierrez@dlsu.edu.ph,09176659863,bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f,-1,2026-11-24 21:36:26
 12,CUSTOMER,Gian Fadriquela,gian.gfadriquela@dlsu.edu.ph,09565932223,b870a2ffe5a477d9a19ca61d328ecf9b8c0d4ce912cebd7ac8e37f7033d8d519,-1,2026-12-02 17:28:41
 13,CUSTOMER,Gian Fadriquela,gian.gfadriquela@gmail.com,09565932223,b870a2ffe5a477d9a19ca61d328ecf9b8c0d4ce912cebd7ac8e37f7033d8d519,-1,2026-12-02 17:30:11
